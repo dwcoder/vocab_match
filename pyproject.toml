@@ -1,11 +1,13 @@
 [project]
 name = "vocab-match"
 version = "0.1.3"
-description = ""
+description = "A vocabulary practice game: match foreign words to their meanings against the clock, using your own word list."
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
 authors = [
-    { name = "Flet developer", email = "you@example.com" }
+    { name = "DWBester" }
 ]
 dependencies = [
     "flet>=1.1.2"
@@ -31,8 +33,8 @@ pythonpath = ["src"]
 desktop_flavor = "full"    # Change to "full" to use flet-audio and flet-video
 org = "io.github.dwcoder"
 product = "vocab-match"
-company = "Flet"
-copyright = "Copyright (C) 2023-2026 by Flet"
+company = "DWBester"
+copyright = "Copyright (C) 2026 DWBester"
 
 # src/assets/icon.png is the icon for every platform. Keep it transparent and
 # filling the whole canvas: web, Windows and Linux show it as-is, and Flet
